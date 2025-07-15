@@ -1,0 +1,154 @@
+abundant hair	HP:0100874
+acanthosis nigricans	HP:0000956
+cyanosis	HP:0000961
+skin dimple	HP:0010781
+broad nails	HP:0001821
+broad nails	HP:0001821
+hypoplastic nails	HP:0008386
+cutis gyrata	HP:0010541
+pale	HP:0000980
+hyperhidrosis	HP:0000975
+cyanosis of nail beds	HP:0001063
+scaly skin	HP:0040189
+hyperhidrosis	HP:0000975
+widow's peak	HP:0000349
+synophrys	HP:0000664
+arched eyebrows	HP:0002553
+arched eyebrows	HP:0002553
+long eyelashes	HP:0000527
+synophrys	HP:0000664
+arched eyebrows	HP:0002553
+sparse hair	HP:0008070
+skin laxity	HP:0000973
+abnormal nails	HP:0001597
+widow's peak	HP:0000349
+widow's peak	HP:0000349
+long eyelashes	HP:0000527
+hypertrichosis	HP:0000998
+thick scalp hair	HP:0100874
+low anterior hair line	HP:0000294
+hypertrichosis	HP:0000998
+thick hair	HP:0100874
+hypertrichosis	HP:0000998
+sacral dimple	HP:0000960
+cutis aplasia of the scalp	HP:0007385
+alopecia	HP:0001596
+distorted creases	HP:0007477
+sparse hair	HP:0008070
+dysplastic nails	HP:0002164
+low posterior hairline	HP:0002162
+single palmar creases	HP:0000954
+unusual hair	HP:0001595
+prominent scalp veins	HP:0001043
+scant scalp hair	HP:0008070
+minimal body hair	HP:0002231
+loose skin folds	HP:0001582
+bridged palmar creases	HP:0011310
+hyperpigmented macule	HP:0001034
+receding hair line	HP:0009890
+scarce upper eyelashes	HP:0040050
+absent lower eyelashes	HP:0007646
+limited beard growth	HP:0007464
+scarce axillary hair	HP:0002215
+low hair line	HP:0000294
+highly arched eyebrows	HP:0002553
+fetal finger pads	HP:0001212
+hypoplastic nails	HP:0008386
+sparse lower eyelashes	HP:0007776
+absent lower eyelashes	HP:0007646
+sparse lower eyelashes	HP:0007776
+preauricular tag	HP:0000384
+sparse lower eyelashes	HP:0007776
+ear pits	HP:0004467
+laterally flared eyebrows	HP:0007733
+laterally flared eyebrows	HP:0007733
+“mephistophean” eyebrows	HP:0002553
+paucity of scalp hair	HP:0002209
+skin tag	HP:0010609
+sacral dimple	HP:0000960
+cutis gyrata of the forehead	HP:0010541
+multiple hair whorls	HP:0010813
+hypertrichosis	HP:0000998
+skin tag	HP:0010609
+sacral dimple	HP:0000960
+sparse hair	HP:0008070
+neck with excess skin folds	HP:0005989
+sparse hair	HP:0008070
+neck with excess skin folds	HP:0005989
+sparse hair	HP:0008070
+flared eyebrows	HP:0011229
+high arched eyebrows	HP:0002553
+curly eyelashes	HP:0007665
+sparse lower eyelashes	HP:0007776
+sparse hair	HP:0008070
+sparse hair	HP:0008070
+widow’s peak	HP:0000349
+single palmar creases	HP:0000954
+widow’s peak	HP:0000349
+high anterior hairline	HP:0009890
+skin laxity	HP:0000973
+sparse hair	HP:0008070
+pigmented skin lesions	HP:0005587
+brittle nails	HP:0001808
+hypoplastic nails	HP:0008386
+jaundice.	HP:0000952
+cafe-au-lait spot	HP:0000957
+single transverse palmar crease	HP:0000954
+lower eyelid fat pads	HP:0001114
+lower eyelid fat pads	HP:0001114
+lower eyelid fat pads	HP:0001114
+pseudo-atrophy of skin	HP:0004334
+synophrys	HP:0000664
+bushy eyebrows	HP:0000574
+small nails	HP:0001792
+single transverse palmar crease	HP:0000954
+thin hair	HP:0002213
+widow’s peak	HP:0000349
+con’s lick	HP:0002236
+simian creases	HP:0000954
+hypoplastic nails	HP:0008386
+sacral dimple	HP:0000960
+arched eyebrows	HP:0002553
+lateral hair whorl	HP:0010814
+café au lait macules	HP:0000957
+coarse hair	HP:0002208
+arched eyebrows	HP:0002553
+broad brows	HP:0011229
+sparse scalp hair	HP:0002209
+male pattern baldness	HP:0002292
+single palmar crease	HP:0000954
+excessive perspiration	HP:0000975
+low anterior hairline	HP:0000294
+hairy forehead	HP:0011335
+synophrys	HP:0000664
+arched eyebrows	HP:0002553
+sacral dimple	HP:0000960
+pallor	HP:0000980
+single transverse crease	HP:0000954
+skin tethering	HP:0001059
+neonatal jaundice	HP:0006579
+hypertrichosis	HP:0000998
+Hypertrichosis	HP:0000998
+abundant terminal hair	HP:0000998
+excessive hair growth	HP:0000998
+hypertrichosis	HP:0000998
+cyanosis	HP:0000961
+preauricular tags	HP:0000384
+single palmar creases	HP:0000954
+single palmar crease	HP:0000954
+toenail hypoplasia	HP:0008386
+ear pit	HP:0004467
+sparse eyelashes	HP:0000653
+arched eyebrows	HP:0002553
+full eyebrows	HP:0000574
+deep-set nails	HP:0001814
+anonychia	HP:0001798
+anonychia	HP:0001798
+high arched eyebrows	HP:0002553
+low-set forehead hairline	HP:0000294
+dysplastic nails	HP:0002164
+temporal baldness	HP:0002232
+high arched eyebrows	HP:0002553
+preauricular skin tags	HP:0000384
+redundant skin folds	HP:0001582
+low posterior hairline	HP:0002162

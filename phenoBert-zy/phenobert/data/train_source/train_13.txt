@@ -1,0 +1,22 @@
+decreased level of haemoglobin	HP:0001903
+marrow fibrosis	HP:0011974
+hematemesis	HP:0002248
+germinal matrix hemorrhage	HP:0030748
+bone marrow hypoplasia	HP:0005528
+bone marrow hypoplasia	HP:0005528
+anemia	HP:0001903
+quantitative T-cell deficiency	HP:0005403
+coagulopathy	HP:0003256
+coagulopathy	HP:0003256
+von Willebrand disease	HP:0008330
+intraventricular hemorrhage	HP:0030746
+anemia	HP:0001903
+Anemia	HP:0001903
+B-cell lymphoma	HP:0012191
+thrombocytopenia	HP:0001873
+low platelet count	HP:0001873
+subdural chronic hematoma	HP:0100309
+pulmonary hemorrhage	HP:0040223
+pulmonary hemorrhages	HP:0040223
+pulmonary haemorrhage	HP:0040223
+subdural hemorrhage	HP:0100309

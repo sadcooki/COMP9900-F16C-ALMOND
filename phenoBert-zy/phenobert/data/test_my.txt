@@ -1,0 +1,511 @@
+proptosis	HP:0000520
+nevus	HP:0003764
+skin tags	HP:0010609
+furrowed palms	HP:0007469
+umbilical stump	HP:0001544
+obstructive respiration	HP:0006536
+early closures of the coronal, squamous and lambdoid sutures	HP:0001363
+exophthalmos	HP:0000520
+ventricular enlargement	HP:0002119
+brachycephaly	HP:0000248
+proptosis	HP:0000520
+ventricular enlargement	HP:0002119
+motor impairment	HP:0002275
+delayed developmental milestones	HP:0001263
+cardiac defect	HP:0001627
+ventricular septum defect	HP:0001629
+cryptorchidism	HP:0000028
+facial dysmorphic features	HP:0001999
+speech articulation difficulties	HP:0009088
+emotional behaviour problems	HP:0100851
+temper tantrums	HP:0025160
+short stature	HP:0004322
+short hands	HP:0004279
+cutaneous syndactyly of fingers	HP:0010554
+cryptorchidism	HP:0000028
+over-riding scrotum	HP:0000049
+macrocephaly	HP:0000256
+frontal bossing	HP:0002007
+hypertelorism	HP:0000316
+down slant of palpebral fissures	HP:0000494
+short nose	HP:0003196
+anteverted nostrils	HP:0000463
+wide philtrum	HP:0000289
+thin upper lip	HP:0000219
+short stature	HP:0004322
+brachydactyly	HP:0001156
+round face	HP:0000311
+hypertelorism	HP:0000316
+epicanthic folds	HP:0000286
+widow's peak	HP:0000349
+small nose	HP:0003196
+anteverted nares	HP:0000463
+long philtrum	HP:0000343
+cutaneous syndactyly	HP:0012725
+brachydactyly	HP:0001156
+clinodactyly of the IVth	HP:0040025
+inguinal hernia	HP:0000023
+umbilical hernia	HP:0001537
+shawl scrotum	HP:0000049
+short stature	HP:0004322
+varus metatarsus	HP:0001840
+unusual facial appearance	HP:0001999
+short stature	HP:0004322
+hypertelorism	HP:0000316
+antimongoloid slant of palpebral fissures	HP:0000494
+widow's peak	HP:0000349
+small nose	HP:0003196
+anteverted nares	HP:0000463
+long philtrum	HP:0000343
+cutaneous syndactyly	HP:0012725
+transverse palmar crease	HP:0000954
+shawl scrotum	HP:0000049
+cryptorchidism	HP:0000028
+inguinal hernia	HP:0000023
+umbilical hernia	HP:0001537
+hypotonic	HP:0001252
+delayed developmental milestones	HP:0001263
+short stature	HP:0004322
+hyperactivity and attention deficit	HP:0007018
+hypertelorism	HP:0000316
+palpebral ptosis	HP:0000508
+short nose	HP:0003196
+anteverted nostrils	HP:0000463
+long philtrum	HP:0000343
+low-set ears	HP:0000369
+prominent umbilicus	HP:0001544
+hyperextensible joints	HP:0001382
+brachydactyly	HP:0001156
+cutaneous II–V syndactyly	HP:0005650
+telecanthus	HP:0000506
+blepharophimosis	HP:0000581
+blepharoptosis	HP:0000508
+down slanted palpebral fissures	HP:0000494
+arched eyebrows	HP:0002553
+cleft lip	HP:0410030
+narrow ear canals	HP:0000402
+umbilical hernia	HP:0001537
+limited supination-pronation of the forearms	HP:0006394
+mixed hearing loss	HP:0000410
+nasolacrimal duct obstruction	HP:0000579
+hypermetropia	HP:0000540
+astigmatism	HP:0000483
+radioulnar synostosis	HP:0002974
+ventricular dilatation	HP:0002119
+hydrocephalus	HP:0000238
+craniosynostosis	HP:0001363
+cloverleaf skull	HP:0002676
+hypertelorism	HP:0000316
+prominent eyes	HP:0000520
+ptosis	HP:0000508
+downslanting palpebral fissures	HP:0000494
+mildface hypoplasia	HP:0011800
+low nasal bridge	HP:0005280
+anteverted nares	HP:0000463
+small mouth	HP:0000160
+posteriorly angulated ears	HP:0000358
+preauricular creases	HP:0004450
+prominent umbilical stump	HP:0001544
+hypoplastic nails	HP:0008386
+hypoplastic labia majora	HP:0000059
+anteriorly placed anus	HP:0001545
+deglutition	HP:0002015
+Arterial hypertension	HP:0000822
+respiratory distress	HP:0002098
+arterial hypertension	HP:0000822
+developmentally delayed	HP:0001263
+no suck	HP:0002033
+optic atrophy	HP:0000648
+cloverleaf skull	HP:0002676
+Arnold-Chiari malformation	HP:0002308
+proptosis	HP:0000520
+hypoplasia of the supraorbital ridges	HP:0009891
+hypertelorism	HP:0000316
+divergent strabismus	HP:0020049
+deep creases below his eyes	HP:0100876
+high nasal bridge	HP:0000426
+midface hypoplasia	HP:0011800
+atresia of the external ear canals	HP:0000413
+preauricular pit	HP:0004467
+ear creases	HP:0004450
+neonatal teeth	HP:0000695
+gingival hyperplasia	HP:0000212
+narrow palate	HP:0000189
+bifid uvula	HP:0000193
+acanthosis nigricans	HP:0000956
+skin tags	HP:0010609
+excess neck skin	HP:0005989
+prominent umbilicus	HP:0001544
+sacral tag	HP:0000960
+hypospadias	HP:0000047
+prominent scrotal raphé	HP:0012857
+redundant palmar and plantar skin	HP:0007469
+broad thumbs	HP:0011304
+syndactyly of the second and third toes	HP:0004691
+flat occiput	HP:0005469
+prominent forehead	HP:0011220
+cranial vault remodeling	HP:0000267
+choanal stenosis	HP:0000452
+mixed hearing loss	HP:0000410
+optic nerve hypoplasia	HP:0000609
+myopia	HP:0000545
+astigmatism	HP:0000483
+Obstructive sleep apnea	HP:0002870
+Arnold-Chiari malformation	HP:0002308
+hydrocephalus	HP:0000238
+motor delays	HP:0001270
+trigonocephaly	HP:0000243
+proptosis	HP:0000520
+downslanting palpebral fissures	HP:0000494
+flat nasal bridge	HP:0005280
+small mandible	HP:0000347
+talipes equinovarus	HP:0001762
+microcornea	HP:0000482
+extra metatarsal bone	HP:0001449
+broad phalanx	HP:0010174
+talipes equinovarus	HP:0001762
+extra halluces	HP:0010066
+polyhydramnios	HP:0001561
+edematous	HP:0000969
+hypertrichosis	HP:0000998
+patent ductus arteriosus	HP:0001643
+thickened inter-ventricular septum	HP:0005144
+low muscle tone	HP:0001252
+joint laxity	HP:0001382
+hematemesis	HP:0002248
+duodenitis	HP:0033117
+ulceration	HP:0034274
+mood swings	HP:0000712
+hypertrophic cardiomyopathy	HP:0001639
+esophagitis	HP:0100633
+cognitive problems	HP:0100543
+poor concentration	HP:0031987
+low self-esteem	HP:0031469
+tiredness	HP:0012378
+reduced length	HP:0004322
+micrognathia	HP:0000347
+cleft of the palate	HP:0000175
+patellar dislocation	HP:0002999
+hypoacusis	HP:0000365
+shortening of the limbs	HP:0009826
+brachydactyly	HP:0001156
+limited supination at the elbow	HP:0006394
+brachydactyly	HP:0001156
+splitting of the proximal phalanx of digit I	HP:0009671
+fusion of the capitate and hamate bones	HP:0001241
+short stature	HP:0004322
+micrognathia	HP:0000347
+palatal cleft	HP:0000175
+subluxation of her knees	HP:0004976
+high forehead	HP:0000348
+flat face	HP:0012368
+brachydactyly	HP:0001156
+irregular metacarpal epiphyses	HP:0009190
+reduction of intervertebral spaces	HP:0002945
+scalp edema	HP:0025672
+cystic hygroma	HP:0000476
+echogenic kidneys	HP:0033130
+hepatomegaly	HP:0002240
+polyhydramnios	HP:0001561
+hydrops	HP:0001789
+polyhydramnios	HP:0001561
+hydrops	HP:0001789
+growth restriction	HP:0001511
+poor respiratory effort	HP:0002094
+posteriorly placed tongue	HP:0009087
+microretrognathia	HP:0000308
+small chest	HP:0005257
+tall forehead	HP:0002003
+occiput prominent	HP:0000269
+overlapping sutures	HP:0010823
+low-set ears	HP:0000369
+micrognathia	HP:0000347
+high palate	HP:0000218
+neck skin folds	HP:0005989
+narrow chest	HP:0000774
+brachydactyly	HP:0001156
+single transverse palmar creases	HP:0000954
+seizure	HP:0001250
+hypoxic episode	HP:0012418
+metabolic decompensation	HP:0001942
+nystagmus	HP:0000639
+renal failure	HP:0000083
+nonunion gap acidosis	HP:0004918
+renal tubular acidosis	HP:0001947
+RTA	HP:0001947
+elevated liver enzymes	HP:0002910
+shortened tibia	HP:0005736
+bell-shaped chest	HP:0001591
+increased AP diameter	HP:0000256
+closed sagittal suture	HP:0004442
+patent foramen ovale	HP:0001655
+PFO	HP:0001655
+small aortic isthmus.A	HP:0034227
+biliary cirrhosis	HP:0002613
+cholestasis	HP:0001396
+bile duct proliferation	HP:0001408
+cholangitis	HP:0030151
+accumulation of lipids in the chondrocytes	HP:0032929
+sagittal synostosis	HP:0004442
+desaturations	HP:0012418
+bradycardias	HP:0001662
+asystoles	HP:0001695
+apneic episodes	HP:0002104
+delayed development	HP:0001263
+hypotonic	HP:0001252
+feeding difficulties	HP:0011968
+hypothyroidism	HP:0000821
+delays with the neurodevelopmental milestones	HP:0012758
+unable to walk	HP:0002540
+minimal speech	HP:0002465
+anxious	HP:0000739
+self-mutilating behavior	HP:0000742
+short neck	HP:0000470
+low hairline	HP:0002162
+low set ears	HP:0000369
+synophrys	HP:0000664
+hypertelorism	HP:0000316
+antevert nares	HP:0000463
+high-arched palate	HP:0000218
+prognatism	HP:0000303
+hyperextensbile fingers	HP:0006094
+pectus carinatum	HP:0000768
+scoliosis	HP:0002650
+genu varus	HP:0002970
+unable to speak	HP:0002465
+unable to walk	HP:0002540
+scapula abnormalities	HP:0000782
+dysgenesis of the corpus callosum	HP:0006989
+premature rupture of membranes	HP:0001788
+placenta previa	HP:0430070
+floppy	HP:0001290
+poor respiratory effort	HP:0002098
+craniofacial anomalies	HP:0000929
+proptosis	HP:0000520
+hypertelorism	HP:0000316
+downslanting palpebral fissures	HP:0000494
+retromicrognathia	HP:0000308
+rhizomelic shortening of the extremities	HP:0008905
+limited extension of the elbows	HP:0001377
+pectus excavatum	HP:0000767
+dislocated hips	HP:0002827
+talipes equinovarus	HP:0001762
+broad thumbs	HP:0011304
+bridged transverse palmar creases	HP:0011310
+patent ductus arteriosus	HP:0001643
+PDA	HP:0001643
+shortening of the humeri	HP:0006507
+angulated clavicles	HP:0000895
+hypoplasia of the pelvis	HP:0009103
+absent fibulae	HP:0002990
+respiratory failure	HP:0002878
+desaturations	HP:0012418
+bradycardia	HP:0001662
+apnea	HP:0002104
+obstructive breathing pattern	HP:0002793
+apneic	HP:0002104
+hypoxia	HP:0012418
+large, atypical, giant chondrocytes	HP:0030330
+abnormal cartilage	HP:0002763
+giant chondrocytes	HP:0030330
+acellular matrix	HP:0008178
+micromelic	HP:0002983
+micromelic shortening	HP:0002983
+ulnar deviation of the wrists	HP:0003049
+broad hands	HP:0001169
+broad fingers	HP:0001500
+talipes	HP:0001883
+abnormal cardiac axis	HP:0011600
+Kyphosis	HP:0002808
+polyhydramnios	HP:0001561
+flat facial profile	HP:0012368
+mid-face hypoplasia	HP:0011800
+upturned nose	HP:0000463
+cleft palate	HP:0000175
+small chest	HP:0005257
+abnormal posturing of the hands	HP:0002533
+brachydactyly	HP:0001156
+club feet	HP:0001762
+shortening of the humeri	HP:0005792
+bowing of the radii	HP:0002986
+little ossification of the carpals	HP:0001216
+absent fibulae	HP:0002990
+equinovarus deformity	HP:0008110
+absent ossification of the hindfoot	HP:0008142
+delta phalanx shape	HP:0010180
+short  stature	HP:0004322
+triangular face	HP:0000325
+low nasal bridge	HP:0005280
+pectus
+carinatum	HP:0000768
+clinodactyly	HP:0030084
+J  sella	HP:0002680
+hyperlor-
+dosis	HP:0003307
+prominent  forehead	HP:0011220
+anteverted  nasal 
+openings	HP:0000463
+fleshy  nasal  tip	HP:0000414
+full  lips	HP:0012471
+malar  hypoplasia	HP:0000272
+hyperlordosis	HP:0003307
+prominent  heels	HP:0012428
+slender long bones	HP:0003100
+tall lumbar vertebrae	HP:0008421
+tall/foreshortened  vertebrae	HP:0004570
+short stature	HP:0004322
+midface retrusion	HP:0011800
+micrognathia	HP:0000347
+cleft palate	HP:0000175
+downslanting palpebral fissures	HP:0000494
+posteriorly rotated ears	HP:0000358
+maxillar hypoplasia	HP:0000327
+micrognathia	HP:0000347
+dysplastic ears	HP:0031703
+hypoplastic thumbs	HP:0009601
+thenar atrophy	HP:0003393
+no movement in the distal interphalangeal joints	HP:0009697
+enamel hypoplasia	HP:0006297
+cryptorchidism	HP:0000028
+epispadias	HP:0000039
+short limbs	HP:0009826
+increased skull size	HP:0000256
+cleft lip	HP:0410030
+umbilical hernia	HP:0001537
+intra-abdominal testes	HP:0000028
+otitis media	HP:0000388
+none of his primary teeth exfoliated	HP:0006335
+hypertelorism	HP:0000316
+broad nasal root	HP:0000431
+flattened nasal tip	HP:0000437
+narrow nares	HP:0009933
+short tongue	HP:0010295
+gingival hyperplasia	HP:0000212
+dental crowding	HP:0000678
+cleft lip	HP:0410030
+Brachydactyly	HP:0001156
+broad thumbs	HP:0011304
+camptodactyly	HP:0012385
+flat feet	HP:0001763
+drooled excessively	HP:0002307
+motor impairments	HP:0001270
+increased bone density of the lumbar spine	HP:0004563
+abnormal skull configuration	HP:0000929
+facial dysmorphism	HP:0001999
+brachy- and acrocephaly	HP:0000248
+acrocephaly	HP:0000263
+high forehead	HP:0000348
+depressed nasal bridge	HP:0005280
+hypertelorism	HP:0000316
+bulbous nose-tip	HP:0000414
+broad nasal base	HP:0012810
+thick alae nasi	HP:0009928
+anteverted nares	HP:0000463
+long philtrum	HP:0000343
+thin lip vermilion	HP:0000233
+horizontal groove under the lower lip	HP:0011823
+low-set ears	HP:0000369
+overfolded helices	HP:0000396
+broad thumbs	HP:0011304
+broad great toes	HP:0010055
+agenesis of the corpus callosum.	HP:0001274
+brachycephalic	HP:0000248
+clinodactyly of the little fingers	HP:0004209
+sensorineural hearing loss	HP:0000407
+finger contractures	HP:0034681
+sensorineural hearing loss	HP:0000407
+hearing loss	HP:0000365
+contractures	HP:0034681
+joint pain	HP:0002829
+scoliosis	HP:0002650
+tibial stress fractures	HP:0041143
+contracted fingers	HP:0034681
+scoliosis	HP:0002650
+genu valgum	HP:0002857
+leg length discrepancy	HP:0100559
+coxa valga	HP:0002673
+talipes equinovarus	HP:0001762
+developmental delay	HP:0001263
+brachycephaly	HP:0000248
+flat face	HP:0012368
+frontal hair upsweep	HP:0002236
+highly arched eyebrows	HP:0002553
+hypertelorism	HP:0000316
+epicanthic folds	HP:0000286
+long eyelashes	HP:0000527
+wide nasal bridge	HP:0000431
+thin upper lip	HP:0000219
+everted lower lip	HP:0000232
+café au lait	HP:0000957
+scoliosis	HP:0002650
+talipes equinovarus	HP:0001762
+epilepsy	HP:0001250
+short stature	HP:0004322
+5th finger brachydactyly	HP:0009237
+clinodactyly	HP:0030084
+broad thumbs	HP:0011304
+mesomelia of the upper limbs	HP:0005011
+shortened metacarpals	HP:0010049
+mesomelia	HP:0003027
+Eleven rib pairs	HP:0000878
+hypoplastic kidneys	HP:0000089
+prominent cisterna magna	HP:0002280
+radioulna fusion	HP:0002974
+oligosyndactyly	HP:0012165
+oligosyndactyly	HP:0001159
+limb changes	HP:0040064
+simplex collecting systems	HP:0004742
+hypoglycaemias	HP:0001943
+hypoglycaemias	HP:0001943
+global developmental delay	HP:0001263
+cleft lip	HP:0410030
+metopic craniosynostosis	HP:0011330
+hydroceles	HP:0000034
+cleft lip	HP:0410030
+metopic craniosynostosis	HP:0011330
+central apnea	HP:0002871
+frank aspiration	HP:0002835
+speech difficulties	HP:0002167
+tachypnea	HP:0002789
+oligosyndactyly	HP:0001159
+proximally set left thumb	HP:0009623
+upper airway infection	HP:0011947
+respiratory failure	HP:0002878
+pulmonary hypertension	HP:0002092
+tricuspid regurgitation	HP:0005180
+platyspondyly	HP:0000926
+type A1 brachydactyly	HP:0009371
+oligosyndactyly	HP:0001159
+macrocytic anemia	HP:0001972
+neutropenia	HP:0001875
+intrauterine growth retardation	HP:0001511
+growth restriction	HP:0001510
+short stature	HP:0004322
+conductive hearing loss	HP:0000405
+delayed dentition	HP:0000164
+abnormal enamel	HP:0000682
+hydronephrosis	HP:0000126
+vesicoureteral reflux	HP:0000076
+atrial septal defect	HP:0001631
+ventricular septal defects	HP:0001629
+prominent aortic root	HP:0004942
+hypotonia	HP:0001252
+delayed motor milestones	HP:0001270
+delayed speech	HP:0000750
+failure to thrive	HP:0001508
+trigonocephaly	HP:0000243
+frontal bossing	HP:0002007
+small jaw	HP:0000347
+sparse hair	HP:0008070
+low-set ear	HP:0000369
+prominent pre-maxilla	HP:0010759
+recessed chin retrognathia	HP:0000278
+puffy hands	HP:0007514
+undescended testes	HP:0000028
+dysplastic digits	HP:0001780
+rudimentary 2nd	HP:0010325
+4th and 5th toe syndactyly	HP:0004692
+pectus carinatum	HP:0000768
+osteopenia	HP:0000938
+wormian bones	HP:0002645
+delayed bone age	HP:0002750

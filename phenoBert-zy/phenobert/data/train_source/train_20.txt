@@ -1,0 +1,91 @@
+poor sucking	HP:0002033
+poor sucking	HP:0002033
+omphalocele	HP:0001539
+anteriorly placed anus	HP:0001545
+poor appetite	HP:0004396
+hepatomegaly	HP:0002240
+inguinal hernias	HP:0000023
+gastroesophageal reflux	HP:0002020
+swallowing difficulties	HP:0002015
+feeding difficulties	HP:0011968
+omphalocele	HP:0001539
+Omphalocele	HP:0001539
+inguinal hernias	HP:0000023
+inguinal hernia	HP:0000023
+umbilical hernia	HP:0001537
+protuberant abdomen	HP:0001538
+inguinal hernias	HP:0000023
+protuberant abdomen	HP:0001538
+anteriorly displaced anus	HP:0001545
+Feeding difficulty	HP:0011968
+inguinal hernia	HP:0000023
+hepatomegaly	HP:0002240
+gastro-esophageal reflux	HP:0002020
+Hepatomegaly	HP:0002240
+hematemesis	HP:0002248
+esophagitis	HP:0100633
+esophagitis	HP:0100633
+prominent umbilical stump	HP:0001544
+anteriorly placed anus	HP:0001545
+inguinal hernias	HP:0000023
+gastroesophageal reflux	HP:0002020
+constipation	HP:0002019
+cholestatic disease	HP:0002611
+liver dysfunction	HP:0001410
+hypoplastic intrahepatic bile ducts	HP:0005248
+portal fibrosis	HP:0006580
+bile duct proliferation	HP:0001408
+cholestasis	HP:0001396
+cholangitis	HP:0030151
+hepatocyte necrosis	HP:0002605
+accessory spleens	HP:0001748
+bile stasis	HP:0001396
+cholangitis	HP:0030151
+hepatomegaly	HP:0002240
+liver dysfunction	HP:0001410
+cholestasis	HP:0001396
+hepatomegaly	HP:0002240
+liver dysfunction	HP:0001410
+irregularly shaped bile ducts	HP:0001401
+malformation of the ductal plate	HP:0006563
+inguinal hernias	HP:0000023
+inguinal hernias	HP:0000023
+tracheoesophageal fistula	HP:0002575
+right-sided stomach	HP:0100802
+abdominal mass	HP:0031500
+abdominal-wall hernia	HP:0004299
+right-sided stomach	HP:0100802
+abdominal wall protrusion	HP:0004299
+prominent umbilical stump	HP:0001544
+anteriorly placed anus	HP:0001545
+gastroesophageal reflux	HP:0002020
+umbilical hernia	HP:0001537
+omphalocele	HP:0001539
+umbilical hernia	HP:0001537
+umbilical hernia	HP:0001537
+gastroesophageal reflux	HP:0002020
+Hepatomegaly	HP:0002240
+hepatitis	HP:0012115
+cirrhotic evolution	HP:0001394
+splenomegaly	HP:0001744
+desmoid tumor	HP:0100245
+feeding problems	HP:0011968
+pancreatitis	HP:0001733
+pancreatic cysts	HP:0001737
+pancreatic cysts	HP:0001737
+jaundice.	HP:0000952
+enlarged, abdomen	HP:0001538
+enlarged abdomen	HP:0001538
+absent stomach pouch	HP:0100841
+inguinal hernia	HP:0000023
+abdominal distention	HP:0003270
+inguinal hernia	HP:0000023
+umbilical hernia	HP:0001537
+chronic constipation	HP:0012450
+prominent abdomen	HP:0001538
+neonatal jaundice	HP:0006579
+inguinal hernia	HP:0000023
+poor feeding	HP:0011968
+poor feeding	HP:0011968
+feeding difficulties	HP:0011968
+inguinal hernias	HP:0000023

@@ -1,0 +1,133 @@
+breathing difficulty	HP:0002094
+breathing di‰culty	HP:0002094
+upper airway obstruction	HP:0002781
+crying	HP:0005949
+cyanosis	HP:0000961
+apnea	HP:0002104
+tachypnoea	HP:0002789
+respiratory infections	HP:0011947
+alveolar cyst	HP:0032445
+respiratory distress	HP:0002098
+airway obstruction	HP:0006536
+cyanosis of nail beds	HP:0001063
+Upper airway obstruction	HP:0002781
+retractions	HP:0030864
+airway obstruction	HP:0006536
+tracheomalacia	HP:0002779
+respiratory distress	HP:0002098
+aspiration	HP:0002835
+respiratory distress	HP:0002098
+respiratory problems	HP:0002094
+respiratory distress	HP:0002098
+nasal flaring	HP:0030863
+grunting	HP:0030829
+stridor	HP:0010307
+tachypnea	HP:0002789
+coarse breathing sounds	HP:0030830
+oxygen saturation decreased	HP:0012418
+respiratory difficulty	HP:0002094
+inspiratory crackles	HP:0031996
+intercostal retraction	HP:0030864
+bronchopneumonia	HP:0012387
+pneumonia	HP:0002090
+cardio-respiratory arrest	HP:0005943
+respiratory depression	HP:0002791
+respiratory infection	HP:0011947
+respiratory infections	HP:0011947
+cartilagenous tracheal sleeve	HP:0005347
+respiratory disease	HP:0002091
+upper and lower respiratory tract infections	HP:0200117
+hemoptysis	HP:0002105
+hemoptysis	HP:0002105
+respiratory infections	HP:0002205
+upper respiratory tract infections	HP:0002788
+respiratory problems	HP:0002098
+respiratory problems	HP:0002098
+Respiratory failure	HP:0002878
+respiratory failure	HP:0002878
+aspiration pneumonia	HP:0011951
+pneumonia	HP:0002090
+asthma	HP:0002099
+reduced lung capacity	HP:0002091
+pneumonia	HP:0002090
+asthma	HP:0002099
+reduced lung capacity	HP:0002091
+sleep apnea	HP:0010535
+pulmonary hypoplasia	HP:0002089
+obstructive airway disease	HP:0006536
+asthma	HP:0002099
+airway problems	HP:0002094
+lung hypoplasia	HP:0002089
+tracheoesophageal fistula	HP:0002575
+asthma	HP:0002099
+respiratory difficulty	HP:0002094
+respiratory distress	HP:0002098
+respiratory failure	HP:0002878
+laryngeal stenosis	HP:0001602
+pulmonary hypoplasia	HP:0002089
+chest infections	HP:0011947
+aspiration event	HP:0002835
+aspiration event	HP:0002835
+laryngomalacia	HP:0001601
+pneumonias	HP:0002090
+problems	HP:0002094
+respiratory infections	HP:0011947
+respiratory infections	HP:0011947
+respiratory distress	HP:0002098
+Asthma	HP:0002099
+upper respiratory tract infections	HP:0002788
+URTIs	HP:0002788
+asthma	HP:0002099
+bronchiectasis	HP:0002110
+bronchiectasis	HP:0002110
+URTIs	HP:0002788
+snoring	HP:0025267
+dyspnoea	HP:0002094
+pneumonia	HP:0002090
+asphyxia neonatorum	HP:0012768
+respiratory distress	HP:0002098
+shortness of breath	HP:0002094
+hypoplastic lungs	HP:0002089
+shortness of breath	HP:0002094
+reactive lung disease	HP:0002099
+sleep apnea	HP:0010535
+respiratory arrests	HP:0005943
+pulmonary hypertension	HP:0002092
+bronchopneumonia	HP:0002090
+pulmonary hypertension	HP:0002092
+lack of spontaneous respiration	HP:0002793
+respiratory distress	HP:0002098
+pulmonary hypertension	HP:0004890
+Respiratory distress	HP:0002098
+respiratory insufficiency	HP:0002093
+respiratory distress	HP:0002098
+sleep apnea-hypopnea	HP:0010535
+respiratory distress	HP:0002098
+laboured breathing	HP:0002098
+hypoplastic lungs	HP:0002089
+upper airway obstruction	HP:0002781
+respiratory distress	HP:0002098
+upper airway obstruction	HP:0002781
+elevated pulmonary pressures	HP:0004890
+pulmonary hemorrhage	HP:0040223
+pulmonary hemorrhages	HP:0040223
+respiratory tract infections	HP:0011947
+respiratory failure	HP:0002878
+upper airway obstruction	HP:0002781
+snoring	HP:0025267
+obstructive sleep apnea	HP:0002870
+sleep apnea	HP:0010535
+pulmonary haemorrhage	HP:0040223
+cyanosis	HP:0000961
+respiratory distress	HP:0002098
+pulmonary artery stenosis	HP:0004415
+pulmonary artery dilation	HP:0004927
+respiratory distress	HP:0002098
+glottic web	HP:0005950
+inspiratory stridor	HP:0005348
+aspiration	HP:0002835
+asthma	HP:0002099
+bronchitis	HP:0012387
+respiratory distress	HP:0002098
+pulmonary hypertension	HP:0002092
+pulmonary vein stenosis	HP:0011718

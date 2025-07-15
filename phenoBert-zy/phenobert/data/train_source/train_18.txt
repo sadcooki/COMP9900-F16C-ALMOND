@@ -1,0 +1,75 @@
+camptodactyly	HP:0012385
+difficulty in rising from a sitting position	HP:0003698
+Gower maneuver	HP:0003391
+generalized weakness	HP:0003324
+pseudohypertrophic muscular dystrophy	HP:0003560
+unable to run	HP:0009046
+poor muscular development	HP:0009004
+decreased strength in the proximal lower limbs	HP:0008994
+difficulty in walking	HP:0002355
+myopathic changes	HP:0003458
+polymyositis	HP:0100614
+easy fatigability	HP:0003388
+decreased muscle mass	HP:0003199
+poor muscular development	HP:0009004
+facial paresis	HP:0010628
+facial paralysis	HP:0007209
+facial paresis	HP:0010628
+quadriceps wasting	HP:0009050
+weakness	HP:0003324
+facial palsy	HP:0010628
+facial palsy	HP:0010628
+easily fatigued	HP:0003388
+axial hypotonia	HP:0008936
+CDH	HP:0000776
+diaphragmatic defect	HP:0000775
+CDH	HP:0000776
+CDH	HP:0000776
+facial palsy	HP:0010628
+facial palsy	HP:0010628
+facial palsy	HP:0010628
+impaired exercise tolerance	HP:0003546
+hypotonia	HP:0001252
+axial hypotonia	HP:0008936
+appendicular hypertonia	HP:0002509
+hypotonia	HP:0001252
+hypotonia	HP:0001252
+hypotonic	HP:0001252
+hardly walk	HP:0002355
+hypotonia	HP:0001252
+Hypotonia	HP:0001252
+hypotonia	HP:0001252
+hypotrophic muscles	HP:0003202
+restricted walking distance	HP:0002355
+diaphragmatic hernia	HP:0000776
+hypotonic	HP:0001252
+Camptodactyly	HP:0012385
+camptodactyly	HP:0012385
+camptodactyly	HP:0012385
+limited ambulation	HP:0002355
+spastic quadriparesis	HP:0001285
+enlarged tongue	HP:0000158
+muscle wasting	HP:0003202
+macroglossia	HP:0000158
+hip weakness	HP:0003325
+truncal hypotonia	HP:0008936
+interphalangeal joint contractures	HP:0001220
+Hypotonia	HP:0001252
+macroglossia	HP:0000158
+macroglossia	HP:0000158
+contractures	HP:0003121
+pelvic girdle muscle hypotonia	HP:0003749
+diaphragmatic eventration	HP:0009110
+hypotonia	HP:0001252
+hypotonia	HP:0001252
+hypotonia	HP:0001252
+hypotonia	HP:0001252
+hypotonia	HP:0001252
+hypotonia	HP:0001252
+hypotonia	HP:0001252
+hypertonia	HP:0001276
+lower limb abduction	HP:0005750
+upper limb extension	HP:0100360
+muscle weakness	HP:0001324
+muscle weakness	HP:0001324
+fixed flexion at the elbow joints	HP:0002987

@@ -1,0 +1,513 @@
+varus deformity of the knees	HP:0002970
+metaphyseal changes	HP:0000944
+short legs	HP:0006385
+metaphyseal irregularities	HP:0003025
+phalangeal cone-shaped epiphyses of the hand	HP:0010230
+short legs	HP:0006385
+metaphyseal striations	HP:0031367
+phalangeal cone-shaped epiphyses of the hand	HP:0010230
+Metaphyseal dysplasias	HP:0100255
+leg length discrepancy	HP:0100559
+leg length discrepancy	HP:0100559
+pseudoepiphyses of the metacarpals	HP:0009193
+dysplastic (egg shaped) femoral head	HP:0010575
+fibular overgrowth	HP:0003099
+short middle phalanges	HP:0005819
+coxa vara deformity	HP:0002812
+dysplastic (egg shaped) femoral heads	HP:0010575
+short arms	HP:0009824
+short limbs	HP:0009826
+short hands	HP:0004279
+shortened metacarpals	HP:0010049
+flat acetabular roofs	HP:0003180
+large distal femoral epiphyses	HP:0006438
+varus deformity of the tibia	HP:0002970
+irregular proximal tibial metaphyses	HP:0030292
+overgrowth of the fibula	HP:0003099
+genua vara	HP:0002970
+round ossification centre	HP:0006026
+irregular metaphysis	HP:0003025
+rounded epiphysis	HP:0006026
+coxa vara	HP:0002812
+egg shaped femoral heads	HP:0008802
+shortened femoral necks	HP:0100864
+shortened tibiae	HP:0005736
+overgrowth of the fibulae	HP:0003099
+brachydactyly	HP:0001156
+abnormal feet	HP:0001760
+broad hand	HP:0001169
+genua valga	HP:0002857
+flat feet	HP:0001763
+cubitus valgus	HP:0002967
+acetabular dysplasia	HP:0008807
+genua valga	HP:0002857
+pes planus	HP:0001763
+decreased strength in the proximal lower limbs	HP:0008994
+genua valga	HP:0002857
+lower limb deformities	HP:0002814
+prominence of the distal femora	HP:0006387
+quadriceps wasting	HP:0009050
+clubfeet	HP:0001762
+femoral bowing	HP:0002980
+clubfoot	HP:0001762
+sclerosis of the metacarpalia	HP:0006174
+short fifth finger	HP:0009237
+wide ends of long bones	HP:0003016
+brachydactyly	HP:0001156
+clinodactyly of the little fingers.	HP:0004209
+flared metaphyses	HP:0003015
+horizontal acetabular roofs	HP:0003180
+coxa vara	HP:0002812
+brachydactyly	HP:0001156
+clinodactyly of the little fingers	HP:0004209
+flared metaphyses	HP:0003015
+brachydactyly	HP:0001156
+talipes equinovarus	HP:0001762
+defects of the femora	HP:0002823
+modifications of the metaphyseal shape	HP:0000944
+widened metaphyses	HP:0003016
+Lateral deviation of the distal phalanges of his third fingers	HP:0040024
+medial deviation of the distal phalanges of his fourth fingers	HP:0040025
+widening of the metaphyses	HP:0003016
+short hands	HP:0004279
+brachydactyly	HP:0001156
+broad feet	HP:0001769
+brachydactyly	HP:0001156
+club foot	HP:0001762
+clinodactyly V	HP:0004209
+limited supination-pronation of the forearms	HP:0006394
+radioulnar synostosis	HP:0002974
+limited supination-pronation of the forearms	HP:0006394
+radioulnar synostosis	HP:0002974
+equinovalgus	HP:0001772
+hip dislocations	HP:0002827
+Accessory calcaneal ossification centers	HP:0008127
+limb shortness	HP:0009826
+brachydactyly	HP:0001156
+broad diaphyses	HP:0006371
+wide metaphyses	HP:0003016
+hypoplasia of the thumbs	HP:0009601
+large thumbs	HP:0032524
+genu valgum	HP:0002857
+short limbs	HP:0009826
+brachydactyly	HP:0001156
+micromelia	HP:0002983
+micromelia	HP:0002983
+micromelia	HP:0002983
+flat acetabular roofs	HP:0003180
+broad great toes	HP:0010055
+medially deviated thumbs	HP:0009603
+thumbs	HP:0011304
+radio-ulnar synostosis	HP:0005037
+humeral-radial synostosis	HP:0003041
+knee dislocation	HP:0004976
+lateral deviation of her fifth toes	HP:0100346
+knee dislocations	HP:0004976
+short metacarpals	HP:0010049
+irregular size of the metacarpal epiphyses	HP:0005913
+hamate-capitate fusion	HP:0001241
+supernumerary carpal ossification centers	HP:0004288
+dysplasia of the hip acetabulum	HP:0008807
+dislocation of the knees	HP:0004976
+dislocation of both knees	HP:0004976
+lateral deviation of the fifth toes	HP:0100346
+short metacarpals	HP:0010049
+splitting of the first metacarpal	HP:0010022
+Abnormal hands	HP:0005922
+appendicular hypertonia	HP:0002509
+distal reduction of the fingers	HP:0009381
+absence of distal phalanges	HP:0009835
+deformity of the hands	HP:0005922
+short limbs	HP:0009826
+brachydactyly	HP:0001156
+bowed femora	HP:0002980
+short ulnae	HP:0003022
+brachydactyly	HP:0001156
+short metacarpals	HP:0010049
+bowed tibiae	HP:0002982
+short metatarsals	HP:0010743
+genu valgum	HP:0002857
+patellar tracking dysfunction	HP:0010499
+genu varum	HP:0002970
+patella dislocation	HP:0002999
+pes planus	HP:0001763
+Short limbs	HP:0009826
+Dislocating patellae	HP:0002999
+genua vara	HP:0002970
+limb length discrepancy	HP:0100559
+elongated 3rd digits	HP:0100807
+genu valgum	HP:0002857
+single palmar creases	HP:0000954
+brachymetacarpy	HP:0010049
+coxa valga	HP:0002673
+clinodactyly of the fifth toes	HP:0001864
+short extremities	HP:0009826
+clinodactyly of fingers	HP:0040019
+knee hyperlaxity	HP:0045086
+metatarso-phalangeal extra bones	HP:0030367
+hypoplasia of the proximal phalanx of the index fingers	HP:0009597
+abnormally shaped phalanges	HP:0005918
+short-limbed	HP:0009815
+rhizomelic shortening of the limbs	HP:0008905
+Brachydactyly	HP:0001156
+trident appearance of the hands	HP:0004060
+rhizomelic shortening	HP:0008905
+decreased extension of the elbows	HP:0001377
+brachydactyly	HP:0001156
+flared metaphyses	HP:0003015
+short metacarpals	HP:0010049
+dumbbell-shaped femurs	HP:0006375
+splaying of the metaphyses	HP:0003015
+bowing of the femurs	HP:0002980
+metaphyseal flaring	HP:0003015
+tibial widening	HP:0006413
+wide bones in the hands	HP:0009768
+proximal thumbs	HP:0009623
+mesomelic shortness	HP:0003027
+bridged palmar creases	HP:0011310
+foot post-axial polydactyly	HP:0001830
+fifth digit clinodactyly	HP:0004209
+clinodactyly of the 5th digits	HP:0004209
+duplicated calcaneous	HP:0008127
+post-axial polydactyly of his feet	HP:0001830
+brachydactyly	HP:0001156
+syndactyly	HP:0001159
+brachydactyly	HP:0001156
+polydactyly	HP:0010442
+calcaneous-valgus deformity	HP:0001848
+fetal finger pads	HP:0001212
+post-axial polydactyly	HP:0100259
+clinodactyly	HP:0030084
+prominent  heels	HP:0012428
+thumb duplication	HP:0009942
+syndactyly	HP:0001159
+thumb aplasia 	HP:0009601
+overlapping toes	HP:0001845
+synostosis of metacarpals IV and V	HP:0005867
+aplasia of metacarpal I	HP:0010026
+aplasia of the thumbs	HP:0009601
+radial aplasia	HP:0003974
+ulnar hypoplasia	HP:0003022
+sandal gaps	HP:0001852
+small fourth toes	HP:0008093
+underriding fourth toe	HP:0001845
+radioulnar synostosis	HP:0002974
+absent first ray	HP:0009777
+clinodactyly of the index finger	HP:0040022
+club foot	HP:0001762
+ulnar hypoplasia	HP:0006495
+thumb aplasia	HP:0009601
+radial hypoplasia	HP:0002984
+thumb aplasia	HP:0009601
+hypoplastic radius	HP:0002984
+aplasia of the radius	HP:0003974
+thumb aplasia	HP:0009601
+radioulnar synostosis	HP:0002974
+rudimentary thumb	HP:0009601
+talipes	HP:0001883
+overriding fifth toes	HP:0001845
+bifid thumb	HP:0009944
+brachydactyly	HP:0001156
+metatarsus varus	HP:0001840
+immobile fingers	HP:0006135
+micromelia	HP:0002983
+micromelia	HP:0002983
+brachydactyly	HP:0001156
+short limbs	HP:0009826
+abnormally positioned feet	HP:0005656
+short fingers	HP:0001156
+metaphyseal spurs	HP:0005054
+broad metacarpals	HP:0001230
+short limbs	HP:0009826
+bowed femora	HP:0002980
+cupped metaphyses	HP:0003021
+metaphyseal spurs	HP:0005054
+upper limb shortening	HP:0009824
+lower limb deformity	HP:0040069
+talipes equinovarus	HP:0001762
+metaphyseal cupping	HP:0003021
+deformity of her legs	HP:0040069
+short middle phalanges	HP:0005819
+laterally placed thumbs	HP:0009603
+2–3 toe syndactyly	HP:0004691
+2–3 toe syndactyly	HP:0004691
+dysplastic” extra metatarsals	HP:0001449
+polysyndactyly	HP:0001159
+polysyndactyly	HP:0010442
+proximally displaced thumbs	HP:0009623
+poorly ossified femora	HP:0009107
+shortening of all extremities	HP:0009826
+short limbs	HP:0009826
+talipes equinovarus	HP:0001762
+short fingers	HP:0001156
+Small hands	HP:0200055
+interdigital webbing	HP:0006101
+clinodactyly	HP:0030084
+metatarsus adductus	HP:0001840
+genu recurvatum	HP:0002816
+knock knees	HP:0002857
+arachnodactyly	HP:0001166
+clinodactyly	HP:0030084
+brachydactyly	HP:0001156
+Brachydactyly	HP:0001156
+hypoplasia of the distal phalanges of the hands	HP:0009835
+short metatarsal bones	HP:0010743
+clubbing of the distal phalanges	HP:0100759
+Broad feet	HP:0001769
+short metatarsal bones	HP:0010743
+irregularly placed toes	HP:0008141
+syndactylies	HP:0001159
+absent ossification of the capital femoral epiphyses	HP:0008820
+genu valgum	HP:0002857
+patellar dislocation	HP:0002999
+genu valgum	HP:0002857
+club foot	HP:0001762
+tibial hemi-melia	HP:0005772
+no visible ossification of the capital femoral epiphyses	HP:0008820
+delay in carpal bone ossification	HP:0001216
+limb shortening	HP:0005011
+short fingers	HP:0001156
+hypoplasia of phalanges	HP:0009767
+brachydactyly	HP:0001156
+mesomelia	HP:0003027
+brachysyndactyly	HP:0001159
+brachysyndactyly	HP:0001156
+fifth finger clinodactyly	HP:0004209
+brachysyndactyly	HP:0001159
+brachysyndactyly	HP:0001156
+fifth finger clinodactyly	HP:0004209
+brachydactyly	HP:0001156
+5th digit clinodactyly	HP:0004209
+widened metaphysis	HP:0003016
+brachydactyly	HP:0001156
+brachydactyly	HP:0001156
+tapering fingers	HP:0001182
+Clinodactyly of the fifth finger	HP:0004209
+cutaneous syndactyly of the second and third toes	HP:0005709
+leg asymmetry	HP:0100559
+hyperextensible joints of the hands	HP:0006094
+deformed radius	HP:0003977
+dislocated radii	HP:0003083
+cubitus valgus deformity	HP:0002967
+coxa valga	HP:0002673
+valgus instability	HP:0008081
+cubitus varus	HP:0025317
+short femurs	HP:0003097
+metatarsus adductus	HP:0001840
+coxa vulga	HP:0002673
+limb anomalies	HP:0002813
+thumb hypoplasia	HP:0009601
+limited forearm pronation–supination	HP:0006394
+metaphyseal changes	HP:0000944
+short limbs	HP:0009826
+brachydactyly	HP:0001156
+fifth finger clinodactyly	HP:0004209
+syndactyly of the second and third toes	HP:0004691
+interdigital webbing	HP:0006101
+single palmar creases	HP:0000954
+brachydactyly	HP:0001156
+fifth finger clinodactyly	HP:0004209
+proximal limb shortening	HP:0005792
+Short fingers	HP:0001156
+lack of interphalangeal distal creases	HP:0001032
+fifth finger clinodactyly	HP:0004209
+brachydactyly	HP:0001156
+broad hands	HP:0001169
+stubby digits	HP:0009381
+sparing of the first toe	HP:0001852
+brachydactyly	HP:0001156
+shortening of metacarpals	HP:0010049
+broad hands	HP:0001169
+brachydactyly	HP:0001156
+short metacarpals II-V	HP:0010038
+short metacarpals II-V	HP:0010041
+short metacarpals II-V	HP:0010044
+short metacarpals II-V	HP:0010047
+polydactyly	HP:0010442
+single transverse palmar crease	HP:0000954
+short fifth fingers	HP:0009237
+rocker bottom foot	HP:0001838
+short limbs	HP:0009826
+pes planus	HP:0001763
+pes planus	HP:0001763
+short fingers	HP:0001156
+talipes	HP:0001883
+long fingers	HP:0100807
+broad thumbs	HP:0011304
+metaphyseal fractures	HP:0003908
+limb bone deformities	HP:0040068
+limb deformities	HP:0040064
+short extremities	HP:0009826
+limb shortening	HP:0009826
+bowed extremities	HP:0006487
+club foot	HP:0001762
+sparing metaphyses	HP:0003016
+deformities of her extremities	HP:0040064
+limb deformities	HP:0040064
+broad fingers	HP:0001500
+long fingers	HP:0100807
+irregularity of metaphyses	HP:0003025
+adducted halluces	HP:0008080
+chubby square hands	HP:0005922
+clinodactyly	HP:0030084
+broad fingers	HP:0001500
+curved radius	HP:0002986
+short ulna	HP:0003022
+broad metacarps	HP:0001230
+wide phalanges	HP:0006009
+leg length discrepancy	HP:0100559
+femoral fractures	HP:0031846
+hip weakness	HP:0003325
+protrusio acetabuli	HP:0003179
+leg-length discrepancy	HP:0100559
+broad hands	HP:0001169
+single transverse palmar crease	HP:0000954
+short extremities	HP:0009815
+metaphyseal widening	HP:0003016
+micromelia	HP:0002983
+adducted thumbs	HP:0001181
+synostosed metacarpals and phalanges	HP:0005880
+fifth toe laterally deviated	HP:0100346
+radioulnar synostoses	HP:0002974
+fusions of his metacarpals and phalanges	HP:0005880
+abnormally modelled metatarsals	HP:0001832
+wide fourth metatarsal	HP:0001783
+short limbs	HP:0009826
+brachydactyly	HP:0001156
+sandal gap	HP:0001852
+dumbbell femurs	HP:0006375
+metaphyseal flaring	HP:0003015
+short limbs	HP:0009826
+bowed tibia	HP:0002982
+fingers anomalies	HP:0001167
+talipes equinovarus	HP:0001762
+talipes equinovarus	HP:0001762
+syndactyly of the second, third and fourth fingers	HP:0010709
+interphalangeal joint contractures	HP:0001220
+simian creases	HP:0000954
+enlarged toes	HP:0100747
+broad metacarpal nuclei	HP:0001230
+deviated thumbs	HP:0009603
+metaphyseal widening	HP:0003016
+pes planus	HP:0001763
+prominent heels	HP:0012428
+pes planus	HP:0001763
+abnormal fingers	HP:0001167
+broad thumbs	HP:0011304
+brachydactyly	HP:0001156
+syndactyly	HP:0001159
+polydactyly	HP:0010442
+broad halluces	HP:0010055
+talipes equinovarus	HP:0001762
+short thumbs	HP:0009778
+brachydactyly	HP:0001156
+limited elbow extension	HP:0001377
+brachydactyly	HP:0001156
+single palmar crease	HP:0000954
+valgus deformation of the knees	HP:0002857
+brachydactyly of toes II–V	HP:0001885
+brachydactyly of toes II–V	HP:0005643
+brachydactyly of toes II–V	HP:0008093
+brachydactyly of toes II–V	HP:0011917
+hyperplasia of the halluces	HP:0001847
+sparing of the thumb	HP:0009603
+brachydactyly	HP:0001156
+small hands	HP:0200055
+small feet	HP:0001773
+wide hallux	HP:0010055
+enlargement of the distal metaphysis of the femur	HP:0006387
+short limbs	HP:0009826
+radial bowing	HP:0002986
+short femoral neck	HP:0100864
+broad metacarpal	HP:0001230
+brachydactyly	HP:0001156
+disproportionally short limbs	HP:0009826
+broad fingers	HP:0001500
+radial angulation	HP:0002986
+short femoral neck	HP:0100864
+short limbs	HP:0009826
+arched femurs	HP:0002980
+arched femurs	HP:0002980
+shortening of humeri	HP:0005792
+clinodactyly of 5th fingers	HP:0004209
+Genu varum	HP:0002970
+talipes	HP:0001883
+broad hallux	HP:0010055
+preaxial accessory knob	HP:0001841
+4th and 5th toes syndactyly	HP:0004692
+hallux valgus	HP:0001822
+polysyndactyly	HP:0001159
+polysyndactyly	HP:0010442
+ankylosed elbows	HP:0003070
+wide sandal gap	HP:0001852
+broad great toes	HP:0010055
+short femur	HP:0003097
+club foot	HP:0001762
+bowing in lower limbs	HP:0002979
+short limbed	HP:0009826
+bowed long bones of lower limbs	HP:0002979
+poor outline of distal humerus	HP:0003869
+hitchhiker thumb	HP:0001234
+single transverse crease	HP:0000954
+club foot	HP:0001762
+laterally deviated	HP:0100346
+short limbs	HP:0009826
+bowing of lower limbs	HP:0002979
+hitch-hiker thumb	HP:0001234
+rhizomelia	HP:0008905
+femoral shortening	HP:0003097
+limb deformity	HP:0040064
+broad thumbs	HP:0011304
+talipes	HP:0001883
+pelvic girdle muscle hypotonia	HP:0003749
+upper limb defects	HP:0002817
+radial dysplasia	HP:0006433
+club feet	HP:0001762
+bowed forearms	HP:0003956
+preaxial polydactyly	HP:0100258
+adducted left thumb	HP:0001181
+5th finger clinodactyly	HP:0004209
+radial hemimelia	HP:0006501
+radial aplasia	HP:0003974
+small feet	HP:0001773
+hammertoes	HP:0001765
+limb anomalies	HP:0040064
+small hands	HP:0200055
+single palmar creases	HP:0000954
+interlocked toes	HP:0001845
+reverse clubbed foot	HP:0001884
+acetabular protrusion	HP:0003179
+fifth finger clinodactyly	HP:0004209
+single palmar crease	HP:0000954
+toe overlapped	HP:0001845
+toes overlapping	HP:0001845
+radial head dislocation	HP:0003083
+Limited elbow extension	HP:0001377
+short 5th finger	HP:0009237
+short 5th finger	HP:0009237
+pes planus	HP:0001763
+prominent heels	HP:0012428
+large 2nd toes	HP:0100747
+Decreased tubulation of long bones	HP:0003016
+Hypoplastic femoral	HP:0008802
+Narrow metacarpal bones	HP:0006236
+short limbs	HP:0009826
+5th finger clinodactyly	HP:0004209
+rudimentary 5th digit	HP:0006262
+clinodactyly 5th finger	HP:0004209
+brachydactyly	HP:0001156
+wide feet	HP:0001769
+low set 4th left toe	HP:0008141
+syndactyly 2-3	HP:0004691
+Brachymesophalangy 5	HP:0004220
+hypoplastic distal phalanges	HP:0009835
+prominent interphalangeal epiphyses	HP:0006247
+four metacarpal bones	HP:0005914
+missing fingers	HP:0006265
+Upper extremity deformity	HP:0040070
+coxa Vara	HP:0002812
+fixed flexion at the elbow joints	HP:0002987
+dislocation of the hips	HP:0002827
+short humerus	HP:0005792
+humeroradial synostosis	HP:0003041
+brachydactyly	HP:0001156

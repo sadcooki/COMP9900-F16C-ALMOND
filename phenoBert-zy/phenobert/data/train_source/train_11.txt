@@ -1,0 +1,10 @@
+high pitched voice	HP:0001620
+hoarse voice	HP:0001609
+inarticulate speech	HP:0009088
+hypernasal speech	HP:0001611
+articulation problems	HP:0009088
+nasal speech	HP:0001611
+vocal cord paralysis	HP:0001605
+Vocal cord paralysis	HP:0001605
+vocal cord paralysis	HP:0001605
+hypernasal speech	HP:0001611

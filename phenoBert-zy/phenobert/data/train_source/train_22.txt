@@ -1,0 +1,2 @@
+IgG deficient	HP:0004315
+low IgG subclass levels	HP:0032135

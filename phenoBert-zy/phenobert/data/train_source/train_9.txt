@@ -1,0 +1,104 @@
+growth declined	HP:0008897
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+leg length discrepancy	HP:0100559
+leg length discrepancy	HP:0100559
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+short limb dwarfism	HP:0008873
+thin	HP:0001533
+delayed sexual maturation	HP:0000823
+gained weight poorly	HP:0001508
+IUGR	HP:0001511
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+growth failure	HP:0001510
+macrosomic	HP:0001520
+short stature	HP:0004322
+Growth retardation	HP:0001510
+retardation of statural growth	HP:0001510
+retardation of statural growth	HP:0001510
+short stature	HP:0004322
+disproportionately small	HP:0003498
+limb length discrepancy	HP:0100559
+obesity	HP:0001513
+growth retardation	HP:0001510
+micromelic dwarfism	HP:0008873
+short stature	HP:0004322
+rhizomelic shortening of the limbs	HP:0008905
+rhizomelic shortening	HP:0008905
+IUGR	HP:0001511
+small fetus	HP:0004322
+small for gestational age	HP:0001518
+SGA	HP:0001518
+failure to thrive	HP:0001508
+short stature	HP:0004322
+difficulties gaining weight	HP:0001508
+obese	HP:0001513
+short  stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+short stature with a short trunk	HP:0003521
+small for gestational age	HP:0001518
+right-sided spleen	HP:0030853
+heterotaxy	HP:0030853
+Heterotaxy	HP:0030853
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+leg asymmetry	HP:0100559
+obesity	HP:0001513
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+short stature	HP:0004322
+obese	HP:0001513
+short stature	HP:0004322
+small for gestational age	HP:0001518
+short stature	HP:0004322
+intrauterine growth retardation	HP:0001511
+IUGR	HP:0001511
+growth delay	HP:0001510
+small for gestational age	HP:0001518
+SGA	HP:0001518
+SGA	HP:0001518
+Intrauterine growth retardation	HP:0001511
+failure to thrive	HP:0001508
+short stature	HP:0004322
+short stature	HP:0004322
+failure to thrive	HP:0001508
+leg length discrepancy	HP:0100559
+leg-length discrepancy	HP:0100559
+short stature	HP:0004322
+growth retardation	HP:0001510
+short stature	HP:0004322
+small for gestational age	HP:0001518
+short stature	HP:0004322
+short stature	HP:0004322
+obesity	HP:0001513
+growth failure	HP:0001510
+overweight	HP:0025502
+short stature	HP:0004322
+IUGR	HP:0001511
+short stature	HP:0004322
+obese	HP:0001513
+short stature	HP:0004322
+Short stature	HP:0004322
+growth disturbance	HP:0001510
+rhizomelia	HP:0008905
+macrosomia	HP:0001520
+intrauterine growth retardation	HP:0001511
+failure to thrive	HP:0001508
+short stature	HP:0004322
+tall	HP:0000098
+short stature	HP:0004322
+short stature	HP:0004322
+short-limb short stature	HP:0008873

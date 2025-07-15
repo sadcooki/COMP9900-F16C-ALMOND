@@ -1,0 +1,45 @@
+fever	HP:0001945
+feverish	HP:0001945
+elevated erythrocyte sedimentation rate	HP:0003565
+feverish	HP:0001945
+metabolic acidose	HP:0001942
+proteinuria	HP:0000093
+hydrops	HP:0001789
+elevated creatinine values	HP:0003259
+hydrops	HP:0000969
+IgG deficient	HP:0004315
+respiratory and metabolic acidosis	HP:0005967
+increased nuchal translucency	HP:0010880
+increased serum creatinine	HP:0003259
+increased serum creatinine	HP:0003259
+hyperbilirubinemia	HP:0002904
+hyperbilirubinemia	HP:0002904
+febrile illnesses	HP:0001945
+hydrops	HP:0001789
+hydrops	HP:0001789
+febrile illness	HP:0001945
+elevated creatinine values	HP:0003259
+low IgG subclass levels	HP:0032135
+albuminuria	HP:0012592
+tubular proteinuria	HP:0003126
+hypocalciuria	HP:0003127
+hypocitraturia	HP:0012405
+tubular acidosis	HP:0001947
+hypoglycemia	HP:0001943
+vitamin D deficiency	HP:0100512
+hypoglycemia	HP:0001943
+elevated alkaline phosphatase	HP:0003155
+low calcium	HP:0002901
+hypoglycemia	HP:0001943
+Increased serum phosphorus	HP:0002905
+decreased phosphaturia	HP:0012365
+Elevated lactate dehydrogenase	HP:0025435
+edema	HP:0000969
+hypoglycaemias	HP:0001943
+hypoglycaemia	HP:0001943
+hypoglycaemia	HP:0001943
+trans ependymal edema	HP:0002181
+D deficiency	HP:0100512
+fever	HP:0001945
+increased nuchal translucency	HP:0010880
+elevated lactate	HP:0002151
