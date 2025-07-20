@@ -1095,7 +1095,7 @@ def annotate_phrases(text, phrases_list, hpo_tree, fasttext_model, cnn_model, be
         total_hpo_list.append(hpo_list)
         total_hpo2idx.append(hpo2idx)
         total_idx2hpo.append(idx2hpo)
-        sub_model_save_path = f"../models/HPOModel_H/model_l1_{root_idx}.pkl"
+        sub_model_save_path = f"F:/unsw/COMP9900/Phenobert-zy/capstone-project-25t2-9900-f16c-almond/phenoBert-zy/phenobert/models/HPOModel_H_my/model_layer1.pkl"
         loader = ModelLoader()
         sub_model = loader.load_all(sub_model_save_path)
         sub_model.eval()
