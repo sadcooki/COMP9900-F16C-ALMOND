@@ -15,6 +15,8 @@ current_dir = os.path.dirname(os.path.abspath(__file__))
 phenobert_utils_path = os.path.join(current_dir, 'phenobert', 'utils')
 sys.path.insert(0, phenobert_utils_path)
 
+
+
 def predict_single_text(text, output_file=None):
     """
     对单个文本进行预测
@@ -27,7 +29,11 @@ def predict_single_text(text, output_file=None):
         预测结果字符串
     """
     try:
+        #from api import annotate_text
+        import sys
+        sys.path.insert(0, r"F:\unsw\COMP9900\Phenobert-zy\capstone-project-25t2-9900-f16c-almond\phenoBert-zy\phenobert\utils")
         from api import annotate_text
+
         
         print(f"输入文本: {text[:100]}{'...' if len(text) > 100 else ''}")
         
@@ -192,7 +198,7 @@ def main():
     print("=" * 60)
     
     # 设置路径
-    converted_data_dir = "../phenotypeCR_eval-main/phenobert_converted_data"
+    converted_data_dir = r"F:\unsw\COMP9900\Phenobert-zy\capstone-project-25t2-9900-f16c-almond\phenoBert-zy\phenotypeCR_eval-main\phenotypeCR_eval-main\phenobert_converted_data"
     inference_data_dir = os.path.join(converted_data_dir, "inference_data")
     training_data_file = os.path.join(converted_data_dir, "phenobert_training_data.txt")
     output_dir = "prediction_results"
