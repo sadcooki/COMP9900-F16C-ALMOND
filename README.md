@@ -204,7 +204,7 @@ Then you will get a visual interactive interface as shown in the figure below, i
 
 
 
-![gui](https://github.com/EclipseCN/PhenoBERT/blob/main/phenobert/img/gui.gif)
+![gui]([https://github.com/EclipseCN/PhenoBERT/blob/main/phenobert/img/gui.gif]
 
 
 
