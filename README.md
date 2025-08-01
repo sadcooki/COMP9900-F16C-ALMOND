@@ -1,5 +1,5 @@
 # PhenoBERT
- ![logo](https://github.com/EclipseCN/PhenoBERT/blob/main/phenobert/img/logo.jpg) 
+ ![logo](https://github.com/unsw-cse-comp99-3900/capstone-project-25t2-9900-f16c-almond/ui.png) 
 
 A combined deep learning method for automated recognition of human phenotype ontology
 
