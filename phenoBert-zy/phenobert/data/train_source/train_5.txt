@@ -1,8 +1,0 @@
-accessory nipples	HP:0002558
-hypoplastic nipples	HP:0002557
-wide-spaced nipples	HP:0006610
-widely spaced nipples	HP:0006610
-inverted nipples	HP:0003186
-wide-spaced nipples	HP:0006610
-hypoplastic nipples	HP:0002557
-widely spaced nipples	HP:0006610

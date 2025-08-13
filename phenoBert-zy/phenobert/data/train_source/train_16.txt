@@ -1,7 +1,0 @@
-osteoid osteoma	HP:0030433
-sacrococcygeal teratoma	HP:0030736
-sacrococcygeal teratoma	HP:0030736
-hemangioma	HP:0001028
-hemangioma	HP:0001028
-desmoid tumor	HP:0100245
-B-cell lymphoma	HP:0012191
