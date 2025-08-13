@@ -14,4 +14,4 @@ RUN python -m nltk.downloader -d /app/nltk_data \
 
 
 
-CMD ["python", "phenoBert-zy/phenobert/utils/gui.py"]
+CMD ["python", "phenoBert/phenobert/utils/gui.py"]
