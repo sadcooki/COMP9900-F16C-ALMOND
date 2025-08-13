@@ -180,7 +180,7 @@ export MODELSCOPE_CACHE=./models
 
 - The model requires internet connection for initial model download
 - Training outputs are saved with timestamps to avoid overwriting
--**PhenoLLM** generally has stronger generalization ability than **PhenoTagger** and can predict more results, but in certain cases a dictionary-based approach performs better. In practice, we combine PhenoLLM’s outputs with results from PhenoTagger’s dictionary module (dictionary matching means searching for entities from the HPO database within the sentence, labeling them when found, and in cases of overlap, keeping the longest match) to produce the final output.
+- **PhenoLLM** generally has stronger generalization ability than **PhenoTagger** and can predict more results, but in certain cases a dictionary-based approach performs better. In practice, we combine PhenoLLM’s outputs with results from PhenoTagger’s dictionary module (dictionary matching means searching for entities from the HPO database within the sentence, labeling them when found, and in cases of overlap, keeping the longest match) to produce the final output.
 
 ---
 
