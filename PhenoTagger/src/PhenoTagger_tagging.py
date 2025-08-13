@@ -62,30 +62,45 @@ def PubTator_Converter(infile,outfile,biotag_dic,nn_model,para_set):
                     title=''
                     abstract=''
 
-def BioC_Converter(infile,outfile,biotag_dic,nn_model,para_set):
-
-    with open(infile, 'r',encoding='utf-8') as fin:
-        with open(outfile,'w', encoding='utf8') as fout:
+def BioC_Converter(infile, outfile, biotag_dic, nn_model, para_set):
+    with open(infile, 'r', encoding='utf-8') as fin:
+        with open(outfile, 'w', encoding='utf8') as fout:
             collection = bioc.load(fin)
             for document in collection.documents:
-                mention_num=0
+                mention_num = 0
                 for passage in document.passages:
-                    passage_offset=passage.offset
-                    tag_result=bioTag(passage.text,biotag_dic,nn_model,onlyLongest=para_set['onlyLongest'], abbrRecog=para_set['abbrRecog'],Threshold=para_set['ML_Threshold']) 
-                    
-                    for ele in tag_result:
-                        bioc_note = bioc.BioCAnnotation()
-                        bioc_note.id = str(mention_num)
-                        mention_num+=1
-                        bioc_note.infons['identifier'] = ele[2]
-                        bioc_note.infons['type'] = "Phenotype"
-                        bioc_note.infons['score'] = ele[3]
-                        start = int(ele[0])
-                        last = int(ele[1])
-                        loc = bioc.BioCLocation(offset=str(passage_offset+start), length= str(last-start))
-                        bioc_note.locations.append(loc)
-                        bioc_note.text = passage.text[start:last]
-                        passage.annotations.append(bioc_note)
+                    # Iterate through each sentence
+                    for sentence in passage.sentences:
+                        sentence_offset = sentence.offset
+                        sentence_text = sentence.text
+
+                        # Perform NER tagging
+                        tag_result = bioTag(
+                            sentence_text,
+                            biotag_dic,
+                            nn_model,
+                            onlyLongest=para_set['onlyLongest'],
+                            abbrRecog=para_set['abbrRecog'],
+                            Threshold=para_set['ML_Threshold']
+                        )
+
+                        for ele in tag_result:
+                            bioc_note = bioc.BioCAnnotation()
+                            bioc_note.id = str(mention_num)
+                            mention_num += 1
+                            bioc_note.infons['identifier'] = ele[2]
+                            bioc_note.infons['type'] = "Phenotype"
+                            bioc_note.infons['score'] = ele[3]
+
+                            start = int(ele[0])
+                            end = int(ele[1])
+
+                            # offset of relative sentence + offset of sentence relative sentence of whole article
+                            loc = bioc.BioCLocation(offset=str(sentence_offset + start), length=str(end - start))
+                            bioc_note.locations.append(loc)
+                            bioc_note.text = sentence_text[start:end]
+                            sentence.annotations.append(bioc_note)  # Add to sentence level
+
             bioc.dump(collection, fout, pretty_print=True)
 
 def PubTator_negbio(pipeline, argv, infile, outpath):
@@ -182,11 +197,11 @@ def phenotagger_tag(infolder,para_set,outfolder):
                     'charfile':'../dict/char.vocab',
                     'labelfile':'../dict/lable.vocab',
                     'posfile':'../dict/pos.vocab'}
-        modelfile='../models/cnn_hpo_v1.1.h5'
+        modelfile='../models/cnn_PT_v1.2.h5'
         
     elif para_set['model_type']=='bioformer':
         vocabfiles={'labelfile':'../dict/lable.vocab',
-                    'checkpoint_path':'../models/bioformer-cased-v1.0/',
+                    'checkpoint_path':'../models/bioformer-8L/',
                     'lowercase':False}
         modelfile='../models/bioformer_PT_v1.2.h5'
         
@@ -194,13 +209,13 @@ def phenotagger_tag(infolder,para_set,outfolder):
         vocabfiles={'labelfile':'../dict/lable.vocab',
                     'checkpoint_path':'../models/BiomedNLP-PubMedBERT-base-uncased-abstract-fulltext/',
                     'lowercase':True}
-        modelfile='../models/pubmedbert_PT.h5'
+        modelfile='../models/pubmedbert_PT_v1.2.h5'
         
     else:
         vocabfiles={'labelfile':'../dict/lable.vocab',
                     'checkpoint_path':'../models/biobert-base-cased-v1.2/',
                     'lowercase':False}
-        modelfile='../models/biobert-PT.h5'
+        modelfile='../models/biobert_PT_v1.2.h5'
     
     # loading dict and model
         
@@ -220,35 +235,38 @@ def phenotagger_tag(infolder,para_set,outfolder):
     print("begin tagging........")
     start_time=time.time()
     
-    i=0
-    N=0
+    i = 0
+    N = 0
     for filename in os.listdir(infolder):
-        N+=1
+        N += 1
+
     for filename in os.listdir(infolder):
         print("Processing:{0}%".format(round(i * 100 / N)), end="\r")
-        i+=1
-                
-        with open(infolder+filename, 'r',encoding='utf-8') as fin:
-            format=""
+        i += 1
+
+        in_path = os.path.join(infolder, filename)
+        out_path = os.path.join(outfolder, filename)
+
+        with open(in_path, 'r', encoding='utf-8') as fin:
+            format = ""
             for line in fin:
                 pattern_bioc = re.compile('.*<collection>.*')
                 pattern_pubtator = re.compile('^([^\|]+)\|[^\|]+\|(.*)')
                 if pattern_pubtator.search(line):
-                    format="PubTator"
+                    format = "PubTator"
                     break
                 elif pattern_bioc.search(line):
-                    format="BioC"
+                    format = "BioC"
                     break
-            if(format == "PubTator"):
-                PubTator_Converter(infolder+filename,outfolder+filename,biotag_dic,nn_model, para_set)
-                if para_set['negation'] == True:
-                    PubTator_negbio(pipeline, argv, outfolder+filename, outfolder)
-            elif(format == "BioC"):
-                BioC_Converter(infolder+filename,outfolder+filename,biotag_dic,nn_model,para_set)   
-                if para_set['negation'] == True:
-                    negbio_main(pipeline, argv, outfolder+filename, outfolder)
 
-
+            if format == "PubTator":
+                PubTator_Converter(in_path, out_path, biotag_dic, nn_model, para_set)
+                if para_set['negation'] == True:
+                    PubTator_negbio(pipeline, argv, out_path, outfolder)
+            elif format == "BioC":
+                BioC_Converter(in_path, out_path, biotag_dic, nn_model, para_set)
+                if para_set['negation'] == True:
+                    negbio_main(pipeline, argv, out_path, outfolder)
     
     print('tag done:',time.time()-start_time)
 
