@@ -1,9 +1,9 @@
-# PhenoTagger/tests/test_history_and_cache.py
+# test_history_and_cache.py
 import re
 
 def test_history_order_and_limit(tagui_module):
     for i in range(12):
-        tagui_module.run_interactive_ner(f"sent {i}", "bioformer", False, 0.9)
+        tagui_module.run_interactive_ner(f"sent {i}", False, 0.9)
 
     assert len(tagui_module.history_list) == 10
 
@@ -13,8 +13,6 @@ def test_history_order_and_limit(tagui_module):
     assert re.search(r"【INPUT】sent 11\b", hist)
     assert re.search(r"【INPUT】sent 2\b", hist)
     assert hist.find("【INPUT】sent 11") < hist.find("【INPUT】sent 10")
-
-
 
 
 def test_load_model_cached(monkeypatch, tagui_module):
@@ -27,6 +25,6 @@ def test_load_model_cached(monkeypatch, tagui_module):
             super().__init__(*a, **k)
 
     monkeypatch.setattr(tagui_module, "bioTag_BERT", CountingModel, raising=True)
-    m1 = tagui_module.load_model("cnn")
-    m2 = tagui_module.load_model("pubmedbert")
+    m1 = tagui_module.load_model()
+    m2 = tagui_module.load_model()
     assert calls["n"] == 1 and m1 is m2
