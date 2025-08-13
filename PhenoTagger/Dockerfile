@@ -36,4 +36,4 @@ RUN python -m nltk.downloader -d /app/nltk_data \
     punkt averaged_perceptron_tagger wordnet stopwords words maxent_ne_chunker omw-1.4
 
 # entrance
-CMD ["python", "PhenoTagger/src/tagui.py"]
+CMD ["python", "src/tagui.py"]
