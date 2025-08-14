@@ -259,7 +259,7 @@ Both are stored inside `almond_final.tar.gz`.
 ### 3. Download the Image File
 Open the provided Google Drive link:  
 [Google Drive Link] (Replace with actual link)  
-https://drive.google.com/drive/folders/1w98X7skCxY7Fazf1KjBxxPVB3TnDCXig?usp=drive_link
+https://drive.google.com/drive/folders/1tdZP4QQrQFBHWn6ssisOiGGOgFr4wO3r?usp=sharing
 Download all split archive parts:  
 `almond_final.7z.001`, `almond_final.7z.002`, ..., `almond_final.7z.010`  
 to a location with sufficient free disk space, e.g., `<your_download_path>`.
