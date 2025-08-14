@@ -16,7 +16,6 @@ We provide two independent modules:
 - [Repository Structure](#repository-structure)
 - [Prerequisites](#prerequisites)
 - [Download Pre-trained Models](#download-pre-trained-models)
-- [Run with Docker](#run-with-docker)
   - [PhenoTagger (port 7860)](#1-phenotagger-port-7860)
   - [PhenoBERT (port 7890)](#2-phenobert-port-7890)
 - [Batch Inference & Evaluation](#batch-inference--evaluation)
@@ -26,8 +25,35 @@ We provide two independent modules:
 - [Results & Outputs](#results--outputs)
 - [Troubleshooting](#troubleshooting)
 - [License](#license)
-
+- [Run with Docker](#run-with-docker)
 ---
+### 1. Get the Source Code
+```bash
+# Clone the repo
+git clone https://github.com/unsw-cse-comp99-3900/capstone-project-25t2-9900-f16c-almond.git
+cd <your-repo>
+```
+---
+
+### 2. Create Python Virtual Environments
+We recommend separate venvs for `bert` and `tagger` to avoid dependency conflicts.
+
+```bash
+cd PhenoBert
+python3 -m venv berten v
+source .venv/bin/activate   
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+python setup.py
+```
+
+```bash
+cd tagger
+python3 -m venv taggerenv
+source taggerenv/bin/activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
 
 ## Repository Structure
 
@@ -91,29 +117,6 @@ PhenoBert/models/
 - **PhenoBERT (<SPECIFY_BACKBONE>):** [https://drive.google.com/drive/folders/1w98X7skCxY7Fazf1KjBxxPVB3TnDCXig?usp=drive_link](#)
 
 ---
-
-## Run with Docker
-
-**Start `bert-app`**
-```bash
-docker run --rm -it -p 7890:7890 bert-app
-```
-This launches the bert service (UI/API) on port 7890.
-
----
-
-**Start `tagger-app`**  
-In a new terminal window:
-```bash
-docker run --rm -it -p 7860:7860 tagger-app
-```
-This launches the Tagger service (UI/API) on port 7860.
-
----
-
-### Access the Services
-- Tagger Web UI: http://localhost:7860  
-- BERT API: http://localhost:7890
 
 ---
 
@@ -258,7 +261,7 @@ Both are stored inside `almond_final.tar.gz`.
 
 ### 3. Download the Image File
 Open the provided Google Drive link:  
-[Google Drive Link] (Replace with actual link)  
+[Google Drive Link]  
 https://drive.google.com/drive/folders/1tdZP4QQrQFBHWn6ssisOiGGOgFr4wO3r?usp=sharing
 Download all split archive parts:  
 `almond_final.7z.001`, `almond_final.7z.002`, ..., `almond_final.7z.010`  
@@ -370,73 +373,3 @@ docker run --rm -it bert-app pytest -q /app/phenoBert-zy/phenobert/tests
 ```
 
 ---
-
-## GitHub version
-
-### 1. Get the Source Code
-```bash
-# Clone the repo
-git clone https://github.com/unsw-cse-comp99-3900/capstone-project-25t2-9900-f16c-almond.git
-cd <your-repo>
-```
-
-Expected structure (simplified):
-```
-<your-repo>/
-  PhenoBert/
-    requirements.txt
-    src/... (or app code)
-    tests/...
-  PhenoTagger/
-    requirements.txt
-    src/... or tagger/...
-    tests/...
-  README.md
-```
-
----
-
-### 2. Create Python Virtual Environments
-We recommend separate venvs for `bert` and `tagger` to avoid dependency conflicts.
-
-```bash
-cd PhenoBert
-python3 -m venv berten v
-source .venv/bin/activate   # Windows WSL/macOS/Linux
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-python setup.py
-```
-
-```bash
-cd tagger
-python3 -m venv taggerenv
-source taggerenv/bin/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
----
-
-### 3. Download Model
-(No specific command provided; ensure model files are available for both services)
-
----
-
-### 4. Run Services from Source
-
-**Run bert**  
-```bash
-cd bert/phenoBert-zy/phenobert/utils
-python gui.py
-```
-Then open browser: http://localhost:7890
-
----
-
-**Run tagger**  
-```bash
-cd tagger/PhenoTagger/src
-python tagui.py
-```
-Then open browser: http://localhost:7860
