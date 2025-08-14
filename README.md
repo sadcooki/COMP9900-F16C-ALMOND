@@ -80,15 +80,15 @@ PhenoTagger/models/
 ├── bioformer-cased-v1.0/
 └── bioformer_PT_v1.2.h5
 ```
-- **BioFormer tokenizer/config:** [Download link placeholder](#)
-- **`bioformer_PT_v1.2.h5` weights:** [Download link placeholder](#)
+- **BioFormer tokenizer/config:** [https://drive.google.com/drive/folders/1SouFTR-_LHKQrs4DDygjI3ivFlpCxu3A?usp=sharing](#)
+- **`bioformer_PT_v1.2.h5` weights:** [https://drive.google.com/drive/folders/1SouFTR-_LHKQrs4DDygjI3ivFlpCxu3A?usp=sharing](#)
 
 ### PhenoBERT (backbone depends on the weights you use)
 ```
 PhenoBert/models/
 └── <your_phenobert_backbone_and_assets>
 ```
-- **PhenoBERT (<SPECIFY_BACKBONE>):** [Download link placeholder](#)
+- **PhenoBERT (<SPECIFY_BACKBONE>):** [https://drive.google.com/drive/folders/1w98X7skCxY7Fazf1KjBxxPVB3TnDCXig?usp=drive_link](#)
 
 ---
 
@@ -191,13 +191,13 @@ Clears the current input and output fields.
 ### PhenoTagger
 ```bash
 cd src
-python PhenoTagger_eval.py --devfile ../data/106dataset/test.tsv --modeltype bioformer --output ../data/106_eval_output
+python PhenoTagger_eval.py --devfile ../data/106dataset/merged_gold.tsv --modeltype bioformer --output ../data/106_eval_output
 ```
 
 ### PhenoBERT
 ```bash
-python evaluate_performance_ner.py --gold_dir data/gold_corpus_ner --pred_dir data/predictions_ner --output results/
-python evaluate_performance_nen.py --gold_dir data/gold_corpus_nen --pred_dir data/predictions_nen --output results/
+python evaluate_performance_ner.py --gold_dir data/gold_corpus_ner --pred_dir data/predictions_ner --output results/phenobert_ner_report.txt
+python evaluate_performance_nen.py --gold_dir data/gold_corpus_nen --pred_dir data/predictions_nen --output results/phenobert_nen_report.txt
 ```
 
 ---
@@ -259,9 +259,15 @@ Both are stored inside `almond_final.tar.gz`.
 ### 3. Download the Image File
 Open the provided Google Drive link:  
 [Google Drive Link] (Replace with actual link)  
+https://drive.google.com/drive/folders/1w98X7skCxY7Fazf1KjBxxPVB3TnDCXig?usp=drive_link
+Download all split archive parts:  
+`almond_final.7z.001`, `almond_final.7z.002`, ..., `almond_final.7z.010`  
+to a location with sufficient free disk space, e.g., `<your_download_path>`.
 
-Download `almond_final.tar.gz` to a location with sufficient free disk space, e.g., `<your_download_path>`.
+After downloading, use 7-Zip (or compatible tool) to extract **only** `almond_final.7z.001`.  
+The tool will automatically combine the parts and produce `almond_final.tar.gz`.  
 
+**Note:** Do not try to load the `.7z.001` file into Docker — you must first extract it to get `almond_final.tar.gz`, then follow Step 4.
 ---
 
 ### 4. Load the Docker Images
